@@ -5,9 +5,9 @@ sdk: gradio
 sdk_version: 5.49.1
 ---
 
-# Digital Twin Agent
+# Self Rag Agent
 
-Digital Twin Agent is a personal AI representative built with Gradio, OpenAI, LangChain, and FAISS. It answers questions about a person's background, skills, projects, and experience by retrieving relevant context from a personal knowledge base PDF and using that context to generate grounded responses.
+Self Rag Agent is a personal AI representative built with Gradio, OpenAI, LangChain, and FAISS. It answers questions about a person's background, skills, projects, and experience by retrieving relevant context from a personal knowledge base PDF and using that context to generate grounded responses.
 
 The project is designed for portfolio or personal website use cases where visitors can ask career-related questions and receive accurate, context-aware replies. It also captures lead information and stores unanswered questions so the knowledge base can be improved over time.
 

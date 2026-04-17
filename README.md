@@ -146,7 +146,3 @@ User Question
 - Add streaming responses
 - Add source citations from retrieved chunks
 - Improve prompt and evaluation safeguards
-
-## License
-
-Add a license file if you plan to distribute or open-source this project.
